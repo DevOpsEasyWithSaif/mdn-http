@@ -1,0 +1,18 @@
+NOTICE
+
+This repository contains material adapted from MDN Web Docs
+(https://developer.mozilla.org/), copyright Mozilla Contributors.
+
+Original content: "MDN Web Docs" by Mozilla Contributors
+License of the original: Creative Commons Attribution-ShareAlike 2.5 Generic (CC BY-SA 2.5)
+License URL: https://creativecommons.org/licenses/by-sa/2.5/
+Attribution guidelines: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+
+The adaptations in this repository (translation, shortening and rewriting for a
+course audience) are distributed under the same license, CC BY-SA 2.5. Changes
+were made. Each adapted file names the original MDN page it comes from.
+
+Original code samples written by DevOpsEasyWithSaif are in code-samples/ and
+are licensed under the MIT License (see code-samples/LICENSE).
+
+This notice does not imply that Mozilla or MDN endorses this repository.

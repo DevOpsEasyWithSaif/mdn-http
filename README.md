@@ -2,7 +2,7 @@
 
 HTTP notes and exercises for the YouTube course **DevOps Easy with Saif** (Egyptian Arabic, English tech terms). The explanations are adapted from MDN Web Docs.
 
-Course: https://www.youtube.com/@DevOpsEasyWithSaif
+Course: https://www.youtube.com/@warshet_barmaga
 
 ## Status
 
